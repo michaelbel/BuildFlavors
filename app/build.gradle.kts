@@ -86,13 +86,8 @@ base {
     archivesName.set("BuildFlavors-v${android.defaultConfig.versionName}(${android.defaultConfig.versionCode})")
 }
 
-val gmsImplementation by configurations
-val hmsImplementation by configurations
-val fossImplementation by configurations
 dependencies {
-    gmsImplementation(projects.platform.inject)
-    hmsImplementation(projects.platform.inject)
-    fossImplementation(projects.platform.inject)
+    implementation(projects.platform.inject)
     implementation(libs.androidx.core.splashscreen)
     implementation(libs.androidx.hilt.navigation.compose)
     implementation(libs.google.hilt.android)
