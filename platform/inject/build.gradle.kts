@@ -37,4 +37,5 @@ dependencies {
     api(projects.platform.common)
     implementation(libs.google.hilt.android)
     ksp(libs.google.hilt.compiler)
+    ksp(libs.kotlin.metadata.jvm)
 }
