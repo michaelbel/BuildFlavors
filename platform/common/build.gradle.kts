@@ -8,7 +8,11 @@ kotlin {
 
 android {
     namespace = "org.michaelbel.platform.common"
-    compileSdk = libs.versions.compile.sdk.get().toInt()
+    compileSdk {
+        version = release(libs.versions.compile.sdk.asProvider().get().toInt()) {
+            minorApiLevel = libs.versions.compile.sdk.minor.get().toInt()
+        }
+    }
 }
 
 dependencies {
